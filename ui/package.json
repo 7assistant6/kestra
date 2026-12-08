@@ -122,7 +122,7 @@
         "vue": "^3.5.39",
         "vue-echarts": "^8.0.1",
         "vue-gtag": "^3.7.1",
-        "vue-i18n": "^11.4.6",
+        "vue-i18n": "^11.4.27",
         "vue-material-design-icons": "^5.3.1",
         "vue-router": "^5.1.0",
         "vue-tsc": "^3.3.7",

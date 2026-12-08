@@ -50,7 +50,7 @@
     "moment-timezone": "^0.6.2",
     "monaco-editor": "*",
     "vue": "^3.5.0",
-    "vue-i18n": "^11.4.4",
+    "vue-i18n": "^11.4.27",
     "vue-material-design-icons": "^5.3.1",
     "vue-router": ">=5.0.0",
     "yaml": "^2.8.2"
@@ -71,7 +71,7 @@
     "unified": ">=11.0.0",
     "vue": "^3.5.30",
     "vue-echarts": ">=8.0.0",
-    "vue-i18n": "^11.4.4",
+    "vue-i18n": "^11.4.27",
     "xss": "^1.0.15"
   },
   "devDependencies": {
